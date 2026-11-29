@@ -29,9 +29,6 @@ export const experience = [
   { period: "2009", role: "", company: "Demner, Merlicek & Bergmann", url: "https://www.dmb.at" },
   { period: "2008", role: "", company: "Saatchi & Saatchi Stockholm, Ogilvy Stockholm, Frankenstein", url: "" },
   { period: "2007", role: "", company: "DDB Budapest", url: "https://www.ddb.hu" },
-  { period: "2006", role: "", company: "Tappeiner", url: "https://www.tappeiner.it" },
-  { period: "2004", role: "", company: "Peppermint Grafic", url: "https://www.pepp.it" },
-  { period: "2003", role: "", company: "Blauhaus", url: "https://www.blauhaus.it" },
 ];
 
 export const education = [
