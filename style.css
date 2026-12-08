@@ -1,13 +1,13 @@
 :root {
-  /* Tagmodus: dunkles Braun auf Weiß */
-  --ink: #3b2a20;
-  --paper: #ffffff;
-  --grey: #7a6a60;
-  --soft: #a0928a;
-  --line: #ece6e1;
-  --tile: #f4efeb;
-  --nav-bg: rgba(255, 255, 255, .92);
-  --ink-hover: #5a4436;
+  /* Schwarz auf dem Grau des interaktiven PDFs, Tag und Nacht gleich */
+  --ink: #0c0d10;
+  --paper: #d9dddf;
+  --grey: #0c0d10;
+  --soft: #0c0d10;
+  --line: #bfc3c5;
+  --tile: #cdd1d3;
+  --nav-bg: rgba(217, 221, 223, .92);
+  --ink-hover: #545a61;
   color-scheme: light;
   --wrap: 1040px;
   font-family: "Inter", system-ui, sans-serif;
@@ -38,7 +38,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 .nav nav { display: flex; gap: 28px; }
 .nav-r { justify-content: flex-end; }
-.nav a:hover { color: var(--grey); }
+.nav a:hover { color: var(--ink-hover); }
 
 /* Hero: die Bilder stehen im Zentrum, der Titel liegt davor */
 .hero {
@@ -55,8 +55,14 @@ ul { list-style: none; margin: 0; padding: 0; }
 /* «ART» minimal luftiger als «DIRECTION» (margin gleicht den Mehrabstand am Wortende aus) */
 .name .art { letter-spacing: -0.035em; margin-right: -0.01em; }
 .lede { margin: 28px 0 0; font-size: clamp(16px, 1.6vw, 20px); font-weight: 600; position: relative; z-index: 2; }
+/* schwebende Druckform, hinter Bildern und Titel; läuft oben und unten weich aus */
+.float {
+  position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; pointer-events: none;
+  -webkit-mask-image: linear-gradient(transparent, #000 14%, #000 86%, transparent);
+  mask-image: linear-gradient(transparent, #000 14%, #000 86%, transparent);
+}
 .trail-img {
-  position: absolute; z-index: 1; width: clamp(160px, 22vw, 340px); aspect-ratio: 4 / 3; object-fit: cover;
+  position: absolute; z-index: 1; width: clamp(160px, 22vw, 340px); aspect-ratio: 16 / 9; object-fit: cover;
   pointer-events: none; transform: translate(-50%, -50%) scale(.92); opacity: 0;
   animation: trail 1.4s ease-out forwards;
 }
@@ -102,7 +108,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .project { max-width: 1100px; margin: 0 auto; padding: 0 24px 120px; }
 .p-head { text-align: center; padding: clamp(28px, 5vw, 64px) 0 clamp(28px, 4vw, 44px); }
 .back { display: inline-block; font-size: 14px; font-weight: 600; color: var(--grey); margin-bottom: 24px; }
-.back:hover { color: var(--ink); }
+.back:hover { color: var(--ink-hover); }
 .p-client { margin: 0; font-weight: 900; text-transform: uppercase; font-size: clamp(48px, 9vw, 128px); line-height: .88; letter-spacing: -0.045em; overflow-wrap: anywhere; }
 .p-title { margin: 18px auto 0; max-width: 30ch; font-size: clamp(20px, 2.4vw, 28px); font-weight: 600; line-height: 1.25; }
 .p-agency { margin: 14px 0 0; color: var(--grey); font-size: 15px; }
@@ -124,7 +130,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .next { display: block; text-align: center; margin-top: clamp(64px, 8vw, 110px); padding-top: 28px; border-top: 1px solid var(--line); }
 .next span { display: block; font-size: 14px; color: var(--grey); font-weight: 600; }
 .next strong { display: block; margin-top: 8px; font-size: clamp(24px, 3.4vw, 40px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.05; }
-.next:hover strong { color: var(--grey); }
+.next:hover strong { color: var(--ink-hover); }
 
 .nf { text-align: center; padding: 80px 24px 140px; }
 .nf p { color: var(--grey); }
@@ -149,20 +155,6 @@ ul { list-style: none; margin: 0; padding: 0; }
   .card-img img { transition: none; }
   .card a:hover .card-img img { transform: none; }
 }
-
-/* Nachtmodus: warmes Off-White auf dunklem Braun */
-:root[data-theme="dark"] {
-  --ink: #f2ebe4;
-  --paper: #1f1712;
-  --grey: #b3a69c;
-  --soft: #8c7e74;
-  --line: #3a2e26;
-  --tile: #2a201a;
-  --nav-bg: rgba(31, 23, 18, .9);
-  --ink-hover: #ffffff;
-  color-scheme: dark;
-}
-:root[data-theme="dark"] .cta { color: var(--paper); }
 
 .nav-r { align-items: center; }
 

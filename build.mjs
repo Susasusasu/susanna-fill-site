@@ -46,7 +46,6 @@ ${noindex ? '<meta name="robots" content="noindex, follow">\n' : ""}<meta proper
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..900&display=swap" rel="stylesheet">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
-<script>try{localStorage.removeItem("theme")}catch(e){}document.documentElement.dataset.theme=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"</script>
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt</a>
