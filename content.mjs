@@ -21,7 +21,7 @@ export const experience = [
   { period: "01/2024 – heute", role: "", company: "Thjnk Zürich", url: "https://www.thjnk.ch" },
   { period: "06/2023 – 10/2023", role: "Freelance", company: "Scholz & Friends Berlin", url: "https://www.s-f.com" },
   { period: "08/2017 – 06/2023", role: "", company: "TBWA Zürich", url: "https://www.tbwa.ch" },
-  { period: "07 – 08/2017", role: "Hospitality", company: "Lufthansa Innovation Hub", url: "" },
+  { period: "07/2017 – 08/2017", role: "Hospitality", company: "Lufthansa Innovation Hub", url: "" },
   { period: "07/2017", role: "Volunteer", company: "Tech Open Air", url: "" },
   { period: "06/2017", role: "Freelance", company: "TBWA Zürich", url: "https://www.tbwa.ch" },
   { period: "2015 – 2017", role: "", company: "VCCP Berlin", url: "https://www.vccp.com" },
