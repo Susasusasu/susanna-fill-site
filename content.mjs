@@ -20,22 +20,22 @@ export const site = {
 export const experience = [
   { period: "01/2024 – heute", role: "", company: "Thjnk Zürich", url: "https://www.thjnk.ch" },
   { period: "06/2023 – 10/2023", role: "Freelance", company: "Scholz & Friends Berlin", url: "https://www.s-f.com" },
-  { period: "08/2017 – 06/2023", role: "", company: "TBWA Zürich", url: "https://www.tbwa.ch" },
+  { period: "10/2017 – 06/2023", role: "", company: "TBWA Zürich", url: "https://www.tbwa.ch" },
   { period: "07/2017 – 08/2017", role: "Hospitality", company: "Lufthansa Innovation Hub", url: "" },
   { period: "07/2017", role: "Volunteer", company: "Tech Open Air", url: "" },
   { period: "06/2017", role: "Freelance", company: "TBWA Zürich", url: "https://www.tbwa.ch" },
-  { period: "2015 – 2017", role: "", company: "VCCP Berlin", url: "https://www.vccp.com" },
-  { period: "2009 – 2014", role: "", company: "Heimat Berlin", url: "https://www.heimat-berlin.com" },
-  { period: "2009", role: "", company: "Demner, Merlicek & Bergmann", url: "https://www.dmb.at" },
+  { period: "01/2015 – 12/2016", role: "", company: "VCCP Berlin", url: "https://www.vccp.com" },
+  { period: "07/2009 – 11/2014", role: "", company: "Heimat Berlin", url: "https://www.heimat-berlin.com" },
+  { period: "04/2009 – 07/2009", role: "", company: "Demner, Merlicek & Bergmann", url: "https://www.dmb.at" },
   { period: "2008", role: "", company: "Saatchi & Saatchi Stockholm, Ogilvy Stockholm, Frankenstein", url: "" },
   { period: "2007", role: "", company: "DDB Budapest", url: "https://www.ddb.hu" },
 ];
 
 export const education = [
   { period: "2017", title: "Inspiration of Design", school: "Hasso-Plattner-Institut" },
-  { period: "2006 – 2008", title: "", school: "Miami Ad School" },
-  { period: "2006", title: "A-Levels", school: "" },
-  { period: "2002 – 2006", title: "", school: "High school for Graphic Design" },
+  { period: "10/2006 – 09/2008", title: "", school: "Miami Ad School" },
+  { period: "07/2006", title: "A-Levels", school: "" },
+  { period: "09/2001 – 07/2006", title: "", school: "High school for Graphic Design" },
 ];
 
 export const awards = [
