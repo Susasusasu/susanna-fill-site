@@ -55,12 +55,6 @@ ul { list-style: none; margin: 0; padding: 0; }
 /* «ART» minimal luftiger als «DIRECTION» (margin gleicht den Mehrabstand am Wortende aus) */
 .name .art { letter-spacing: -0.035em; margin-right: -0.01em; }
 .lede { margin: 28px 0 0; font-size: clamp(16px, 1.6vw, 20px); font-weight: 600; position: relative; z-index: 2; }
-/* schwebende Druckform, hinter Bildern und Titel; läuft oben und unten weich aus */
-.float {
-  position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; pointer-events: none;
-  -webkit-mask-image: linear-gradient(transparent, #000 14%, #000 86%, transparent);
-  mask-image: linear-gradient(transparent, #000 14%, #000 86%, transparent);
-}
 .trail-img {
   position: absolute; z-index: 1; width: clamp(160px, 22vw, 340px); aspect-ratio: 16 / 9; object-fit: cover;
   pointer-events: none; transform: translate(-50%, -50%) scale(.92); opacity: 0;
@@ -70,6 +64,10 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 .trail-img.static { animation: none; opacity: 1; transform: translate(-50%, -50%); width: clamp(220px, 34vw, 520px); }
 @keyframes trail { 12% { opacity: 1; transform: translate(-50%, -50%) scale(1); } 70% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -50%) scale(.95); } }
+
+/* Navigation über die volle Breite, Inhalt bleibt auf 1132 px */
+.nav { max-width: none; padding: 18px max(24px, calc((100% - 1132px) / 2)); }
+@media (max-width: 760px) { .nav { padding: 14px 18px; } }
 
 /* Section heads */
 .big { margin: 0 0 clamp(28px, 4vw, 48px); text-align: center; font-weight: 900; text-transform: uppercase; font-size: clamp(44px, 7vw, 96px); line-height: .9; letter-spacing: -0.04em; }
