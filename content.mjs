@@ -208,7 +208,7 @@ export const projects = [
     slug: "hornbach-hammer", oldSlug: "/the-hornbach-hammer",
     client: "HORNBACH", title: "The HORNBACH HAMMER",
     cover: "/thumbs/hornbach-hammer/cover.jpg", // Titelbild: Hammer mit Box
-    order: ["vid1", "img2", "img3", "img4", "img5", "img6", "img7"],
+    order: ["vid1", "img2", "img3", "img4", "img7"], // ohne Website-Mockup (5) und langes Format (6)
     agency: "Heimat Berlin", // www.heimat-berlin.com
     videos: ["https://vimeo.com/516136604"],
     images: [
